@@ -123,19 +123,19 @@ GEM
       rake (~> 13.3)
     googleapis-common-protos-types (1.25.0)
       google-protobuf (~> 4.26)
-    grpc (1.85.0)
+    grpc (1.86.0)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.0-aarch64-linux-gnu)
+    grpc (1.86.0-aarch64-linux-gnu)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.0-aarch64-linux-musl)
+    grpc (1.86.0-aarch64-linux-musl)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.0-x86_64-linux-gnu)
+    grpc (1.86.0-x86_64-linux-gnu)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.0-x86_64-linux-musl)
+    grpc (1.86.0-x86_64-linux-musl)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
     grpc-tools (1.85.0)
@@ -362,7 +362,7 @@ DEPENDENCIES
   brakeman
   bundler-audit
   debug
-  grpc (= 1.85.0)
+  grpc (= 1.86.0)
   grpc-tools (= 1.85.0)
   image_processing (~> 2.2)
   kamal
